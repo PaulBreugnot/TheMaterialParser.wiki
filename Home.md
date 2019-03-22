@@ -1,6 +1,8 @@
-Welcome to the TheMaterialParser wiki!
+This guide will present basic steps to install *TheMaterialParser*, use it and eventually contribute to it.
 
 Table of contents
-Getting Started
-Manual
-Known limitations
+1. [Getting Started](https://github.com/PaulBreugnot/TheMaterialParser/wiki/Getting-Started)
+2. Manual
+3. Known Limitations
+3. Project Architecture
+
