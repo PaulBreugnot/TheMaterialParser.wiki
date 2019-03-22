@@ -6,5 +6,5 @@ Table of contents
 1. [Getting Started](https://github.com/PaulBreugnot/TheMaterialParser/wiki/Getting-Started)
 2. [Manual](https://github.com/PaulBreugnot/TheMaterialParser/wiki/Manual)
 3. [Process and known limits](https://github.com/PaulBreugnot/TheMaterialParser/wiki/Process-and-known-limits)
-3. Project Architecture
+3. [Project Architecture](https://github.com/PaulBreugnot/TheMaterialParser/wiki/Project-architecture)
 
