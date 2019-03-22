@@ -3,11 +3,11 @@ This guide assumes that you have already installed and run *TheMaterialParser*, 
 It will detail the steps required to extract data from your datasheets, and a few extra functionalities such as access to the extracted materials database.
 
 # Contents
-1. [Home page](#home_page)
-2. [Create datasheet categories](#create_datasheet_categories)
-3. [Upload datasheets](#upload_datasheets)
-4. [Process datasheets](#process_datasheets)
-5. [Materials database](#materials_database)
+1. [Home page](#home-page)
+2. [Create datasheet categories](#create-datasheet-categories)
+3. [Upload datasheets](#upload-datasheets)
+4. [Process datasheets](#process-datasheets)
+5. [Materials database](#materials-database)
 
 # Home page
 When you start *TheMaterialParser* for the first time, this is how the home page should look like : 
