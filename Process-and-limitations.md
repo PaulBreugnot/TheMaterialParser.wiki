@@ -1,4 +1,4 @@
-*TheMaterialParser* allows you to *semi*-automatize the extraction and standardization process of material compositions. But this is currently more a proof of concept. The tool should still need to be enhanced a lot, along with the quite raw process.
+*TheMaterialParser* allows you to *semi*-automatize the extraction and standardization process of material compositions. But the tool still need to be enhanced a lot, as the parsing process.
 
 # Extraction process
 
