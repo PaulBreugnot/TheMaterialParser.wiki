@@ -31,7 +31,7 @@ This also represent a first name standardization of the parsed data. Each [compo
 2. The component is considered as *balance* if `/(Bal)|(bal)|(Base)|(base)|>|≥/` matches.
 3. The component is considered as *residual* if `/≤|</` matches.
 4. The value.s is / are extracted scanning the string with `/\d+.\d+/`.
-5. If two values matches, the component is considered as a *range*. *value* becomes the mean of the two values, and matching values are saved as *minValue* and *maxValue*.
+5. If two values match, the component is considered as a *range*. *value* becomes the mean of the two values, and matching values are saved as *minValue* and *maxValue*.
 
 **Examples :**
 
@@ -107,3 +107,27 @@ MaxValue :
 Balance : false
 Residual : true
 ```
+
+
+Find more details about composition parsing in [composition.rb](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/app/models/materials/composition.rb)
+
+# Known limitations
+## Balance and residual
+Other characters and words can probably be found to specify a component in balanced or a residual, that are not handled there.
+However, this can simply be fixed adding them to the corresponding regular expressions.
+
+## Valid but incomplete
+When selections are applied to others datasheets, they can be detected as valid, but components can actually be missing.
+
+**Example :**
+
+![IncompleteSelectionExample](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/docs/incomplete_example.png)
+
+For now, the only solution to this problem is to manually check selections / extracted data from those datasheets, even if they are check as *parsed*.
+
+## Complex tables
+Currently, more complex tables are not handled.
+
+**Example :**
+
+![ComplexTable](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/docs/complex_table_example.png)
