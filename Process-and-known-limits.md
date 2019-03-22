@@ -111,7 +111,7 @@ Residual : true
 
 Find more details about composition parsing in [composition.rb](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/app/models/materials/composition.rb)
 
-# Known limitations
+# Known limits
 ## Balance and residual
 Other characters and words can probably be found to specify a component in balanced or a residual, that are not handled there.
 However, this can simply be fixed adding them to the corresponding regular expressions.
