@@ -81,7 +81,7 @@ You're now done on how to upload your datasheets and parse material compositions
 
 # Materials database
 If you have saved some results to the database, come back to *TheMaterialParser* home page, and go to the *Materials* tab.
-![MaterialsExample](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/docs/materials_example.png
+![MaterialsExample](https://github.com/PaulBreugnot/TheMaterialParser/blob/master/docs/materials_example.png)
 
 By default, all the available materials will be displayed.
 You can then apply some filters using the control pane to the left : 
